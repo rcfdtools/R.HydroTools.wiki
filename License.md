@@ -1,8 +1,8 @@
-## R.HydroTools
+### R.HydroTools
 Tools for hydrological an hydraulics computational analysis, by r.cfdtools@gmail.com.
 
 
-## Cláusulas de autor
+### Cláusulas de autor
 
 
 Al descargar, descomprimir, instalar, usar o explorar las herramientas contenidas en este repositorio, sus archivos y documentación, usted como empresa, individuo, estudiante, profesional, empleado o persona, acepta los siguientes términos de uso:
@@ -25,7 +25,7 @@ Se permite la modificación y mejora de los manuales, libros de cálculo electr�
 
 No se permite la privatización, acaparamiento, venta o distribución comercial de este software, ni ningúno de sus componentes, ni de las memorias de cálculo, de los scripts y demás herramientas complementarias que se encuentran en el paquete de datos de instalación.
 
-## Citación
+### Citación
 
 Se permite la reproducción digital parcial o total de estas herramientas, modelos de datos y documentación, siempre que se haga referencia como: "R.HydroTools - Herramientas computacionales para análisis hidrológico e hidráulico", r.cfdtools@gmail.com, https://github.com/rcfdtools/R.HydroTools, Bogotá - Colombia - Suramérica. 2021".
 
