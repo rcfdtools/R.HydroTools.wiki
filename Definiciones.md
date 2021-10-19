@@ -1,3 +1,3 @@
 Definición| Descripción
 --- | ---
-| Stream bed (Cauce) | A stream bed or streambed is the channel bottom of a stream or river, the physical confine of the normal water flow. The lateral confines or channel margins are known as the stream banks or river banks, during all but flood stage. Under certain conditions a river can branch from one stream bed to multiple stream beds. https://en.wikipedia.org/wiki/Stream_bed
+| Stream bed (Cauce) | A stream bed or streambed is the channel bottom of a stream or river, the physical confine of the normal water flow. The lateral confines or channel margins are known as the stream banks or river banks, during all but flood stage. Under certain conditions a river can branch from one stream bed to multiple stream beds. Concavidad del terreno, natural o artificial, por donde corre un río, un canal o cualquier corriente de agua. https://en.wikipedia.org/wiki/Stream_bed, https://www.google.com/
