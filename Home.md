@@ -18,6 +18,9 @@ Herramienta | Descripción
 |  |
 
 ## Herramientas hidráulica de canales
+
+### Generales
+
 Herramienta | Descripción
 --- | ---
 | Parámetros generales para el diseño y modelación de cauces | Este libro de cálculo contiene lineamientos generales para diseño de canales y permite registrar: Parámetros técnicos requeridos, Parámetros técnicos estimados, Parámetros geotécnicos, ambientales y sociales, Parámetros territoriales.   https://github.com/rcfdtools/R.HydroTools/tree/main/DisenoCaucesParametros
@@ -29,12 +32,18 @@ Herramienta | Descripción
 | Evaluación y análisis de sinuosidad en cauces naturales | A partir de las líneas de drenaje restituidas y las líneas esquemáticas que representan tránsito hidrológico en el modelo geográfico de HEC-GeoHMS, determinar el factor de sinuosidad por los siguientes métodos geográficos: Método 1: Estimación del factor de sinuosidad a partir de la longitud euclidiana del valle, Metodo 2: Estimación del factor de sinuosidad a partir de la longitud suavizada del valle (PAEK, 2 km), Método 3: Factor de sinuosidad a partir de la longitud euclidiana del tramo a reemplazar. https://github.com/rcfdtools/R.HydroTools/tree/main/SinuosidadCauceAnalisis
 | Estimación de borde libre en canales - Freeboard | Sobreelevación requerida o borde libre en la sección de un canal, capaz de contener el flujo sin desbordamiento, producto del oleaje o de la sobreelevación de la lámina de agua en tramos curvos y transiciones. Métodos incluídos: Cnal erosionable, Canal revestido, Canal flujo subcritico, Canal flujo supercritico, Canal flujo supercritico sobreelevación en curvatura y transición, Bolinaga, Tierra conformada, Boligana, Concreto o roca, Criterios en función del ancho superficial T en canales revestidos. https://github.com/rcfdtools/R.HydroTools/tree/main/BordeLibreCanal
 | Gradación y rugosidad de diseño en canales | Tamaño característico del material que compone el lecho o la zona de corte en canales realineados y valores de rugosidad a utilizar en el diseño hidráulico de la sección compuesta para la aplicación de diferentes métodos de diseño (Shields, Lane) usando HEC-RAS o el libro de diseño r.cfdtools. El análisis de gradación para determinar los valores d16, d50, d65, d75, d84 y d90, utiliza como referencia la metodología Norma INV-E213-13 - Colombia - Suramérica. Métodos incluídos para estimar el valor característico de la rugosidad de Manning: basados en d50, d65, d75 y d90. https://github.com/rcfdtools/R.HydroTools/tree/main/GradacionRugosidad
+
+
+### Diseño hidráulico
+
+Herramienta | Descripción
+--- | ---
 | Diseño geométrico e hidráulico vertical de canales a superficie libre | Dimensionar la sección hidráulica dominante y de creciente del cauce principal y de los cauces laterales menores, verificando a flujo uniforme la capacidad hidráulica de las sección compuesta y el borde libre requerido. Funcionalidades: Registro y graficación de valores obtenidos en el módulo de diseño hidráulico de HEC-RAS, Secuenciamiento para construcción de regiones y polilíneas de sección en Autodesk Autocad y/o Autodek Civil 3D, Diseño y verificación de secciones transversales para diferentes tipos de geometría (rectangular, triangular, trapezoidal, circular) con cálculo y graficación de profunidades normal y crítica, parámetros y propiedades hidráulicas. Módulo desarrollado por r.cfdtools, Diseño de sección estable por el método de fuerza tractiva. Formulación r.cfdtools. https://github.com/rcfdtools/R.HydroTools/tree/main/DisenoGeometricoHidraulicoVertical
 | Diseño geométrico de pasos de vía en canales usando alcantarillas por área equivalente a descarga libre para modelos hidráulicos en HEC-RAS | Dimensionar la geometría de sección requerida para transpotar el caudal de diseño de creciente bajo pasos de vía usando área equivalente. Es recomendable ubicar los pasos de vía en zonas de corte, en la que se disponga de una profundidad a la base del canal dominante mayor a la profundidad hidráulica de diseño; de este modo se podrán utilizar tuberías de diámetros superiores garantizando el tránsito hidráulico a descarga libre. https://github.com/rcfdtools/R.HydroTools/tree/main/DisenoPasoViaCanal
 | Diseño geométrico horizontal sinuoso de canales | A partir de la estimación de los radios de curvatura característicos de los meandros existentes en cauces naturales, el índice de sinuosidad y los anchos de sección diseñados hidráulicamente para el transporte del caudal dominante y creciente; determinar los siguientes atributos geométricos requeridos para el trazado del corredor del cauce sinuoso en Autodesk Civil 3D: Angulo de deflexión de la onda, α. Longitud sinuosa del río, Lr. Número de ondas sinuosas, n. Longitud hidráulica de cada onda, Lb. Longitud de aproximación entre ondas, La. Número de subdivisiones en el eje del valle suavizado, Lc * (Lm/4). https://github.com/rcfdtools/R.HydroTools/tree/main/DisenoSinuosoCanal
 | Diseño de estructura de caída con contraescalón en sección rectangular | El diseño y construcción de canales hidráulicos requiere frecuentemente del diseño de estructuras de caída, especialmente cuando se busca ajustar o mantener la pendiente de diseño, cuando no se realiza el diseño de cauce sinuoso confinado en valle o cuando debido a procesos erosivos el fondo del canal se degrada y es necesario que este se agrade para recuperar su condición inicial. https://github.com/rcfdtools/R.HydroTools/tree/main/DisenoEstructuraCaidaConContraescalon
 |  |
-|  |
+
 
 ## ¿Cómo colaborar con este proyecto?
 
