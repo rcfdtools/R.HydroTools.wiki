@@ -1,6 +1,6 @@
 Welcome to the R.HydroTools wiki!
 
-![R.HydroTools](https://github.com/rcfdtools/rcfdtools/blob/main/Icons/R.HydroTools.png)
+![R.HydroTools](https://github.com/rcfdtools/rcfdtools/blob/main/Icons/R.HydroTools.svg)
 
 ## ¿Qué es R.HydroTools?
 
