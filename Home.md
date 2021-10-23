@@ -5,10 +5,6 @@ Welcome to the R.HydroTools wiki!
 R.HydroTools, es un proyecto de desarrollo colaborativo para crear y compartir herramientas computacionales relacionadas con modelación hidrológica, modelación hidráulica, análisis estadístico y automatización de procesos geográficos para analítica espacial.
 
 
-## Licencia, cláusulas y condiciones de uso
-https://github.com/rcfdtools/R.HydroTools/wiki/License
-
-
 ## Herramientas hidrología
 
 Herramienta | Descripción
@@ -43,6 +39,10 @@ Herramienta | Descripción
 | Diseño geométrico horizontal sinuoso de canales | A partir de la estimación de los radios de curvatura característicos de los meandros existentes en cauces naturales, el índice de sinuosidad y los anchos de sección diseñados hidráulicamente para el transporte del caudal dominante y creciente; determinar los siguientes atributos geométricos requeridos para el trazado del corredor del cauce sinuoso en Autodesk Civil 3D: Angulo de deflexión de la onda, α. Longitud sinuosa del río, Lr. Número de ondas sinuosas, n. Longitud hidráulica de cada onda, Lb. Longitud de aproximación entre ondas, La. Número de subdivisiones en el eje del valle suavizado, Lc * (Lm/4). https://github.com/rcfdtools/R.HydroTools/tree/main/DisenoSinuosoCanal
 | Diseño de estructura de caída con contraescalón en sección rectangular | El diseño y construcción de canales hidráulicos requiere frecuentemente del diseño de estructuras de caída, especialmente cuando se busca ajustar o mantener la pendiente de diseño, cuando no se realiza el diseño de cauce sinuoso confinado en valle o cuando debido a procesos erosivos el fondo del canal se degrada y es necesario que este se agrade para recuperar su condición inicial. https://github.com/rcfdtools/R.HydroTools/tree/main/DisenoEstructuraCaidaConContraescalon
 |  |
+
+
+## Licencia, cláusulas y condiciones de uso
+https://github.com/rcfdtools/R.HydroTools/wiki/License
 
 
 ## ¿Cómo colaborar con este proyecto?
