@@ -38,4 +38,4 @@ Herramienta | Descripción
 
 ## ¿Cómo colaborar con este proyecto?
 
-En la sección wiki podrás encontrarár información útil para colaborar con este proyecto. https://github.com/rcfdtools/R.HydroTools/wiki/Colabora-con-este-proyecto
+En la sección wiki podrás encontrarás información útil para colaborar con este proyecto. https://github.com/rcfdtools/R.HydroTools/wiki/Colabora-con-este-proyecto
