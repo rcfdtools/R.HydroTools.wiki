@@ -4,7 +4,7 @@ Welcome to the R.HydroTools wiki!
 
 ## ¿Qué es R.HydroTools?
 
-R.HydroTools, es un proyecto de desarrollo colaborativo para crear y compartir herramientas computacionales relacionadas con modelación hidrológica, modelación hidráulica, análisis estadístico y automatización de procesos geográficos para analítica espacial.
+R.HydroTools, es un proyecto de desarrollo colaborativo para crear y compartir herramientas computacionales relacionadas con modelación hidrológica, modelación hidráulica, análisis estadístico y analítica de datos espaciales.
 
 
 ## Herramientas hidrología
