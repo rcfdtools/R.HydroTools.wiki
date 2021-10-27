@@ -40,7 +40,7 @@ Herramienta | Descripción
 | Diseño geométrico de pasos de vía en canales usando alcantarillas por área equivalente a descarga libre para modelos hidráulicos en HEC-RAS | Dimensionar la geometría de sección requerida para transpotar el caudal de diseño de creciente bajo pasos de vía usando área equivalente. Es recomendable ubicar los pasos de vía en zonas de corte, en la que se disponga de una profundidad a la base del canal dominante mayor a la profundidad hidráulica de diseño; de este modo se podrán utilizar tuberías de diámetros superiores garantizando el tránsito hidráulico a descarga libre. https://github.com/rcfdtools/R.HydroTools/tree/main/DisenoPasoViaCanal
 | Diseño geométrico horizontal sinuoso de canales | A partir de la estimación de los radios de curvatura característicos de los meandros existentes en cauces naturales, el índice de sinuosidad y los anchos de sección diseñados hidráulicamente para el transporte del caudal dominante y creciente; determinar los siguientes atributos geométricos requeridos para el trazado del corredor del cauce sinuoso en Autodesk Civil 3D: Angulo de deflexión de la onda, α. Longitud sinuosa del río, Lr. Número de ondas sinuosas, n. Longitud hidráulica de cada onda, Lb. Longitud de aproximación entre ondas, La. Número de subdivisiones en el eje del valle suavizado, Lc * (Lm/4). https://github.com/rcfdtools/R.HydroTools/tree/main/DisenoSinuosoCanal
 
-### Estructiras hidráulicas
+### Estructuras hidráulicas
 
 Herramienta | Descripción
 --- | ---
