@@ -1,10 +1,10 @@
-## Cláusulas de autor
+## Cláusulas de autor para R.HydroTools
 
 Al descargar, descomprimir, instalar, usar o explorar las herramientas contenidas en este repositorio, sus archivos y documentación, usted como empresa, individuo, investigador, estudiante, profesional, empleado o persona, acepta los siguientes términos de uso:
 
-* r.cfdtools@gmail.com le concede una licencia de uso global, no exclusiva, de libre uso y revocable en cualquier momento, siempre y cuando sea única y exclusivamente para su uso personal o privado y no tenga como fin un uso comercial.
+* _r.cfdtools@gmail.com_ le concede una licencia de uso global, no exclusiva, de libre uso y revocable en cualquier momento, siempre y cuando sea única y exclusivamente para su uso personal o privado y no tenga como fin un uso comercial.
 
-* Cláusula de exención de responsabilidad: r.cfdtools@gmail.com, No se responsabiliza de la aplicación y uso de los resultados obtenidos a través de sus modelos y herramientas. Es responsabilidad de los usuarios: verificar, comparar, evaluar y analizar Sí los scripts, algoritmos, funciones, objetos aplicados y los resultados obtenidos, cumplen con las metodologías y estándares de análisis aplicables en ingeniería, estadística, hidrología e hidráulica.
+* Cláusula de exención de responsabilidad: _r.cfdtools@gmail.com_, No se responsabiliza de la aplicación y uso de los resultados obtenidos a través de sus modelos y herramientas. Es responsabilidad de los usuarios: verificar, comparar, evaluar y analizar Sí los scripts, algoritmos, funciones, objetos aplicados y los resultados obtenidos, cumplen con las metodologías y estándares de análisis aplicables en ingeniería, estadística, hidrología e hidráulica.
 
 * Se permite la reproducción digital de los documentos electrónicos, No se permite su reproducción impresa en medios físicos.
 
