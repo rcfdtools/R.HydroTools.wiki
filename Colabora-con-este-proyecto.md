@@ -10,7 +10,8 @@ Con tu cuenta de usuario y través de la opción _Issues_ localizada en la parte
 
 
 ### Método adicional
-Sí conoce de algún método de análisis complementario a los propuestos en las herramientas de este proyecto, formule y envíe en un libro de Microsoft Excel con un ejemplo funcional. Reportar a través de la opción _Issues_ indicando la ruta del repositorio externo que incluye el ejemplo funcional (p. ej.: Google Drive, OneDrive, Wetransfer). Los créditos del nuevo método serán incluídos en este repositorio o dentro de la herramienta del proyecto una vez sean incorporados a R.HydroTools. En _Issues_ indique cómo quiere ser referenciado, por ejemplo, a través de su perfil en GitHub, su correo electrónico o su perfil en redes científicas.
+* Libros de cálculo y Modeladores de procesos geográficos: Sí conoce de algún método de análisis complementario a los propuestos en las herramientas de este proyecto, formule y envíe en un libro de Microsoft Excel con un ejemplo funcional. Reportar a través de la opción _Issues_ indicando la ruta del repositorio externo que incluye el ejemplo funcional (p. ej.: Google Drive, OneDrive, Wetransfer). Los créditos del nuevo método serán incluídos en este repositorio o dentro de la herramienta del proyecto una vez sean incorporados a R.HydroTools. En _Issues_ indique cómo quiere ser referenciado, por ejemplo, a través de su perfil en GitHub, su correo electrónico o su perfil en redes científicas.
+* Scripts: cuando se trate de la incorporación de métodos adicionales dentro de _Scripts_ o código, se recomienda utilizar la opción _Fork_ de GitHub, de esta forma podrá crear una copia y en una versión modificada realizar la programación del método adicional. Luego podrá solicitar la incorporación a la versión oficial a través de la opción _Pull requests_.
 
 
 ### Nuevas herramientas
