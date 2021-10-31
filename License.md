@@ -1,4 +1,4 @@
-## Cláusulas de autor para R.HydroTools
+## Cláusulas de autor
 
 Al descargar, descomprimir, instalar, usar o explorar las herramientas contenidas en este repositorio, sus archivos y documentación, usted como empresa, individuo, investigador, estudiante, profesional, empleado o persona, acepta los siguientes términos de uso:
 
