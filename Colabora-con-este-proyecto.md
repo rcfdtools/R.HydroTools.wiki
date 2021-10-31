@@ -1,6 +1,7 @@
 Crea tu cuenta de usuario en GitHub y marca este repositorio como favorito con la opción _Star_, de esta forma podrás seguir este proyecto y podrás acceder a la zona de discusión.
 
 https://github.com/rcfdtools/R.HydroTools/issues
+
 https://github.com/rcfdtools/R.HydroTools/discussions
 
 * Reportar un error: con tu cuenta de usuario y a través de la opción _Issues_ localizada en la parte superior, reporte errores identificados en la formulación, en los valores de entrada de los casos de estudio utilizados como ejemplo, en la documentación y en general en cualquier elemento. Indique el nombre de la herramienta y el link completo del repositorio (por ejemplo: _https://github.com/rcfdtools/R.HydroTools/tree/main/BordeLibreCanal_). 
