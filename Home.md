@@ -53,6 +53,12 @@ Herramienta | Descripción
 | Diseño hidráulico y geométrico de rápidas | Una rápida es un canal de gran pendiente que conecta dos tramos de un canal con pendiente suave entre los que existe un desnivel considerable en una longitud corta. Obliga a conducir el agua en ese tramo sobre pendientes pronunciadas y con altas velocidades. Cuando la longitud de la rápida es corta, se la denomina caída inclinada y su diseño hidráulico es el mismo que el de la rápida. Las rápidas pueden ser utilizadas para realizar conexión de cauces laterales a canales principales de desviación, ya que es posible ajustar la pendiente natural del terreno y por tal razón, el movimiento de tierras es menor al de una entrega usando estructuras escalonadas a flujo rasante. Una desventaja en su implementación es la erosión generada por las altas velocidades del canal de la rápida. https://github.com/rcfdtools/R.HydroTools/tree/main/DisenoEstructuraRapida
 |  |
 
+### Modelación 2D usando HEC-RAS y RAS Mapper
+
+Herramienta | Descripción
+--- | ---
+| Diques de protección o encausamiento usando RAS Mapper | El diseño hidráulico de canales requiere de la verificación de zonas suceptibles a inundación, bien sea por que la creciente de diseño no puede ser encausada sin desbordarse previamente al pasar al canal diseñado en su zona de inicio, o por que en su punto de descarga no existen cotas de confinamiento hidráulico que garanticen que el flujo no desborde o inunde zonas próximas, razón por la cual es necesario realizar el diseño y localización de diques complementarios. https://github.com/rcfdtools/R.HydroTools/blob/main/DisenoDique/Readme.md
+
 
 ## Licencia, cláusulas y condiciones de uso
 https://github.com/rcfdtools/R.HydroTools/wiki/License
