@@ -22,5 +22,5 @@ Al descargar, descomprimir, instalar, usar o explorar las herramientas y guías 
 
 ## Citación
 
-Se permite la reproducción digital parcial o total de estas herramientas, modelos de datos y documentación, siempre que se haga referencia como: "R.HydroTools - Herramientas computacionales para análisis hidrológico e hidráulico", r.cfdtools@gmail.com, https://github.com/rcfdtools/R.HydroTools, Bogotá - Colombia - Suramérica.".
+Se permite la reproducción digital parcial o total de estas herramientas, guías de desarrollo, modelos de datos y documentación, siempre que se haga referencia como: "R.HydroTools - Herramientas computacionales para análisis hidrológico e hidráulico", r.cfdtools@gmail.com, https://github.com/rcfdtools/R.HydroTools, Bogotá - Colombia - Suramérica.".
 
