@@ -2,12 +2,12 @@ Welcome to the R.HydroTools wiki!
 
 ![R.HydroTools](https://github.com/rcfdtools/rcfdtools/blob/main/Icons/R.HydroTools.svg)
 
-## ¿Qué es R.HydroTools?
+### ¿Qué es R.HydroTools?
 
 R.HydroTools, es un proyecto de desarrollo colaborativo para crear y compartir herramientas computacionales relacionadas con modelación hidrológica, modelación hidráulica, análisis estadístico y analítica de datos espaciales.
 
 
-## Herramientas hidrología
+### Herramientas hidrología
 
 Herramienta | Descripción
 --- | ---
@@ -16,9 +16,9 @@ Herramienta | Descripción
 | [Curva de duración de caudal - FDC](https://github.com/rcfdtools/R.HydroTools/tree/main/CurvaDuracionCaudal) | Las curvas de duración de caudal son una de las herramientas utilizadas en hidrología, proveen información sobre el porcentaje del tiempo que el caudal o flujo excede un valor específico. 
 
 
-## Herramientas hidráulica de canales
+### Herramientas hidráulica de canales
 
-### Generales
+#### Generales
 
 Herramienta | Descripción
 --- | ---
@@ -33,7 +33,7 @@ Herramienta | Descripción
 | [Gradación y rugosidad de diseño en canales](https://github.com/rcfdtools/R.HydroTools/tree/main/GradacionRugosidad) | Tamaño característico del material que compone el lecho o la zona de corte en canales realineados y valores de rugosidad a utilizar en el diseño hidráulico de la sección compuesta para la aplicación de diferentes métodos de diseño (Shields, Lane) usando HEC-RAS o el libro de diseño r.cfdtools. El análisis de gradación para determinar los valores d16, d50, d65, d75, d84 y d90, utiliza como referencia la metodología Norma INV-E213-13 - Colombia - Suramérica. Métodos incluídos para estimar el valor característico de la rugosidad de Manning: basados en d50, d65, d75 y d90. 
 
 
-### Diseño hidráulico
+#### Diseño hidráulico
 
 Herramienta | Descripción
 --- | ---
@@ -42,7 +42,7 @@ Herramienta | Descripción
 | [Diseño geométrico horizontal sinuoso de canales](https://github.com/rcfdtools/R.HydroTools/tree/main/DisenoSinuosoCanal) | A partir de la estimación de los radios de curvatura característicos de los meandros existentes en cauces naturales, el índice de sinuosidad y los anchos de sección diseñados hidráulicamente para el transporte del caudal dominante y creciente; determinar los siguientes atributos geométricos requeridos para el trazado del corredor del cauce sinuoso en Autodesk Civil 3D: Angulo de deflexión de la onda, α. Longitud sinuosa del río, Lr. Número de ondas sinuosas, n. Longitud hidráulica de cada onda, Lb. Longitud de aproximación entre ondas, La. Número de subdivisiones en el eje del valle suavizado, Lc * (Lm/4). 
 
 
-### Diseño estructuras hidráulicas
+#### Diseño estructuras hidráulicas
 
 Herramienta | Descripción
 --- | ---
@@ -53,17 +53,17 @@ Herramienta | Descripción
 | [Diseño hidráulico y geométrico de rápidas](https://github.com/rcfdtools/R.HydroTools/tree/main/DisenoEstructuraRapida) | Una rápida es un canal de gran pendiente que conecta dos tramos de un canal con pendiente suave entre los que existe un desnivel considerable en una longitud corta. Obliga a conducir el agua en ese tramo sobre pendientes pronunciadas y con altas velocidades. Cuando la longitud de la rápida es corta, se la denomina caída inclinada y su diseño hidráulico es el mismo que el de la rápida. Las rápidas pueden ser utilizadas para realizar conexión de cauces laterales a canales principales de desviación, ya que es posible ajustar la pendiente natural del terreno y por tal razón, el movimiento de tierras es menor al de una entrega usando estructuras escalonadas a flujo rasante. Una desventaja en su implementación es la erosión generada por las altas velocidades del canal de la rápida. 
 |  |
 
-### Modelación 2D usando HEC-RAS y RAS Mapper
+#### Modelación 2D usando HEC-RAS y RAS Mapper
 
 Herramienta | Descripción
 --- | ---
 | [Diques de protección o encausamiento usando RAS Mapper](https://github.com/rcfdtools/R.HydroTools/blob/main/DisenoDique/Readme.md) | El diseño hidráulico de canales requiere de la verificación de zonas suceptibles a inundación, bien sea por que la creciente de diseño no puede ser encausada sin desbordarse previamente al pasar al canal diseñado en su zona de inicio, o por que en su punto de descarga no existen cotas de confinamiento hidráulico que garanticen que el flujo no desborde o inunde zonas próximas, razón por la cual es necesario realizar el diseño y localización de diques complementarios. 
 
 
-## Licencia, cláusulas y condiciones de uso
+### Licencia, cláusulas y condiciones de uso
 https://github.com/rcfdtools/R.HydroTools/wiki/License
 
 
-## ¿Cómo colaborar con este proyecto?
+### ¿Cómo colaborar con este proyecto?
 
 En la sección _wiki_ encontrarás información útil para colaborar con este proyecto, reportar errores, proponer casos de estudio, proponer métodos adicionales para que sean integrados en nuevas versiones, reportar nuevas referencias bibliográficas o para compartir tus propios desarrollos con la comunidad científica. https://github.com/rcfdtools/R.HydroTools/wiki/Colabora-con-este-proyecto
