@@ -1,5 +1,5 @@
 <div align="center">
-<img align="center"  alt="R.HydroTools" src="https://github.com/rcfdtools/rcfdtools/blob/main/Icons/R.HydroTools.svg" width="240px"/>
+<img alt="R.HydroTools" src="https://github.com/rcfdtools/rcfdtools/blob/main/Icons/R.HydroTools.svg" width="300px">
 <br> Welcome to the R.HydroTools wiki!
 </div>
 
