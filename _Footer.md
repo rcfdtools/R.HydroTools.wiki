@@ -1,1 +1,9 @@
-R.HydroTools - Tools for hydrological an hydraulics computational analysis, by r.cfdtools@gmail.com.
+**Licencia, cláusulas y condiciones de uso:** R.HydroTools es de uso libre para fines académicos, conoce nuestra [licencia, cláusulas, condiciones de uso](https://github.com/rcfdtools/R.HydroTools/wiki/License) y como referenciar los contenidos publicados en este repositorio.
+
+**wiki & listado de actividades disponibles:** Encuentra el índice de todas las actividades, scripts, herramientas, cláusulas, condiciones de uso y como colaborar con R.HydroTools, en la sección [wiki](https://github.com/rcfdtools/R.HydroTools/wiki) de este repositorio.
+
+**Clonación:** Para compatibilidad completa de las rutas utilizadas en los scripts y herramientas de R.HydroTools, en Microsoft Windows clonar y/o descomprimir en _D:\R.HydroTools_. Enlace para clonación https://github.com/rcfdtools/R.HydroTools.git.
+
+**Ayuda y soporte:** a través de la pestaña _[Discussions](https://github.com/rcfdtools/R.HydroTools/discussions)_ localizada en la parte superior de esta ventana, podrás encontrar y participar en los [_anuncios o noticias_](https://github.com/rcfdtools/R.HydroTools/discussions/categories/announcements) publicados, enviarnos tus [_ideas_](https://github.com/rcfdtools/R.HydroTools/discussions/categories/ideas) para herramientas complementarias, participar en preguntas y respuestas [_Q&A_](https://github.com/rcfdtools/R.HydroTools/discussions/categories/q-a) y realizar [_publicaciones o consultas generales_](https://github.com/rcfdtools/R.HydroTools/discussions/categories/general).
+
+_¡Encontraste útil este repositorio!, apoya su difusión marcando este repositorio con una ⭐ o síguenos dando clic en el botón Follow de [r.cfdtools](https://github.com/rcfdtools) en GitHub._
