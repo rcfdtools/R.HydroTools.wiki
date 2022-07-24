@@ -61,12 +61,3 @@ Herramienta | Descripción
 Herramienta | Descripción
 --- | ---
 | [Diques de protección o encausamiento usando RAS Mapper](https://github.com/rcfdtools/R.HydroTools/blob/main/DisenoDique/Readme.md) | El diseño hidráulico de canales requiere de la verificación de zonas suceptibles a inundación, bien sea por que la creciente de diseño no puede ser encausada sin desbordarse previamente al pasar al canal diseñado en su zona de inicio, o por que en su punto de descarga no existen cotas de confinamiento hidráulico que garanticen que el flujo no desborde o inunde zonas próximas, razón por la cual es necesario realizar el diseño y localización de diques complementarios. 
-
-
-### Licencia, cláusulas y condiciones de uso
-https://github.com/rcfdtools/R.HydroTools/wiki/License
-
-
-### ¿Cómo colaborar con este proyecto?
-
-En la sección _wiki_ encontrarás información útil para colaborar con este proyecto, reportar errores, proponer casos de estudio, proponer métodos adicionales para que sean integrados en nuevas versiones, reportar nuevas referencias bibliográficas o para compartir tus propios desarrollos con la comunidad científica. https://github.com/rcfdtools/R.HydroTools/wiki/Colabora-con-este-proyecto
